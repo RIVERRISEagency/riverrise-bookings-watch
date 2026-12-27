@@ -48,7 +48,7 @@ PAGE = """<!DOCTYPE html>
     <p class="note">RIVERRISE BOOKINGS has no booking fees. Card processing still applies. The trips and prices in the video are examples.</p>
     <div class="cta">
       <a class="btn btn-p" href="https://riverrisebookings.com/demo/">Book a free demo</a>
-      <a class="btn btn-s" href="https://demo.riverrisebookings.com/#book">Try the booking window</a>
+      <a class="btn btn-s" href="https://demo.riverrisebookings.com/#book" target="_blank" rel="noopener">Try the booking window</a>
     </div>
     <p class="call">Questions? Call or text sales at <a href="tel:{tel}">{sales}</a>.</p>
   </div>
